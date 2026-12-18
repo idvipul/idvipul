@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Software Engineer with 6+ years of experience specializing in scalable microservices, data pipeline architecture, CI/CD automation, and workflow optimization to enhance efficiency and reliability. Proficient in cloud infrastructure management, delivering resilient, scalable, and cost-effective solutions.
+<p align="left">Data Engineer with 6+ years of experience specializing in scalable microservices, data pipeline architecture, CI/CD automation, and workflow optimization to enhance efficiency and reliability. Proficient in cloud infrastructure management, delivering resilient, scalable, and cost-effective solutions.
 </p>
 
 ###
