@@ -2,14 +2,16 @@
 
 ###
 
-<p align="left">Data Engineer with 6+ years of experience specializing in scalable microservices, data pipeline architecture, CI/CD automation, and workflow optimization to enhance efficiency and reliability. Proficient in cloud infrastructure management, delivering resilient, scalable, and cost-effective solutions.
+<p align="left">Data Engineer with 7+ years of experience specializing in scalable microservices, data pipeline architecture, CI/CD automation, and workflow optimization to enhance efficiency and reliability. Proficient in cloud infrastructure management, delivering resilient, scalable, and cost-effective solutions.
 </p>
 
 ###
 <h2 align="left">Work Experience</h2>
 
-- Senior Data Enginner @ Zendesk | Dec 2021 - 2024 | San Francisco, CA, USA
-- Software Engineer II @ CDK Global | Nov 2019 - Dec 2021 | San Jose, CA, USA
+- Lead Data Engineer @ InfyStrat | June 2024 - Present | Bengaluru, KA, India
+- Senior Data Engineer - Assistant Manager @ InfoCepts | Dec 2025 - May 2024 | Nagpur, MH, India
+- Senior Data Engineer @ Zendesk | Dec 2021 - Nov 2024 | San Francisco, CA, USA
+- Data Engineer II @ CDK Global | Nov 2019 - Dec 2021 | San Jose, CA, USA
 - Software Engineer @ Vyako Technologies | Jun 2016 - Jun 2017 | Nagpur, MH, India
 
 <h2 align="left">Tech Stack</h2>
